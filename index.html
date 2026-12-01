@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Controle do Quiosque</title>
+<title>.ComIDS</title>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f3f1ec;--sf:#fff;--tx:#1d2b2a;--mu:#6b7977;--ac:#0f6b63;--ac2:#fff;--dv:#c2410c;--cr:#0f6b63;--bd:#dcd8cf;--hl:#e4efe9;
@@ -16,7 +16,7 @@ body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.4 "Bricolage Grot
 main{max-width:880px;margin:0 auto;padding:16px}
 h1{font-size:1.5rem;font-weight:800;margin:0}
 h2{font-size:1.1rem;margin:0 0 10px}
-header{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:14px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
 .day{text-align:right;color:var(--mu);font-size:.85rem}.day b{display:block;font-size:1.4rem;color:var(--ac);font-weight:800}
 nav{display:flex;gap:6px;margin-bottom:14px;border-bottom:2px solid var(--bd)}
 nav button{flex:1;padding:10px;border:0;background:none;color:var(--mu);font:600 1rem inherit;font-family:inherit;border-bottom:3px solid transparent;margin-bottom:-2px;cursor:pointer}
@@ -43,14 +43,15 @@ input,select{padding:9px;border:1px solid var(--bd);border-radius:8px;background
 .hist{background:var(--hl);border-radius:8px;padding:10px;margin-top:8px}
 .empty{color:var(--mu);padding:8px 0}
 .scroll{overflow-x:auto}
-.sync-st{font-size:.78rem;color:var(--mu)}
+.sync-st{display:block;font-size:.78rem;color:var(--mu);margin-top:4px}
+.logo-img{display:block;height:72px;width:auto;max-width:180px;object-fit:contain}
 </style>
 </head>
 <body>
 <main>
 <header>
   <div>
-    <h1>Controle do Quiosque</h1>
+    <img src="comidslogo.png" alt="Comids - Controle do Quiosque" class="logo-img">
     <span class="sync-st" id="syncSt">Conectando ao Supabase...</span>
   </div>
   <div class="day"><span id="clk"></span><br>Vendido hoje<b id="hoje">R$ 0,00</b></div>
@@ -338,3 +339,6 @@ loadFromSupabase();
 </script>
 </body>
 </html>
+```[cite: 5, 6]
+
+Se quiser a logo um pouco maior ou menor, basta ajustar `height: 72px` na classe `.logo-img`[cite: 6]. Ficou do jeito que você imaginava?
